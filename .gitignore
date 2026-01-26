@@ -1,0 +1,9 @@
+# Node/Python artifacts
+node_modules/
+__pycache__/
+
+# VSCode
+.vscode/
+
+# Resume placeholder
+assets/resume/resume.pdf
