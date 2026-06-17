@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Stefan Delgado — IT Project Manager (Web & Mobile)</title>
+  <title>Stefan Delgado — QA Tester, Software Developer & Project Coordinator</title>
   <link rel="stylesheet" href="assets/css/styles.css" />
-  <meta name="description" content="Stefan Delgado — Web Developer & Project Manager. I lead web and mobile projects from concept to deployment, bridging business needs and technical execution." />
+  <meta name="description" content="Stefan Delgado is a Software QA Tester, Developer, and Project Coordinator with experience in web/mobile development, quality assurance, and cross-functional coordination." />
   <link rel="icon" href="assets/images/avatar.svg">
 </head>
 <body>
@@ -17,7 +17,7 @@
         <li><a href="#skills">Skills</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#contact">Contact</a></li>
-        <li><a class="btn small" href="assets/resume/resume.pdf" download>Download CV</a></li>
+        <li><button id="resumeBtn" class="btn small" type="button">Resumes</button></li>
       </ul>
       <button class="nav-toggle" aria-label="Open menu">☰</button>
     </nav>
@@ -27,108 +27,196 @@
     <!-- Hero / Landing -->
     <section id="hero" class="hero container">
       <div class="hero-left">
+        <span class="hero-pill">QA · Software Development · Project Coordination</span>
         <h1>Stefan Delgado</h1>
-        <p class="role">IT Project Manager (Web & Mobile)</p>
-        <p class="value">I lead web and mobile projects from concept to deployment, bridging business needs and technical execution.</p>
+        <p class="role">I help teams ship reliable software with strong quality, clean delivery, and clear coordination.</p>
+        <p class="value">I blend testing, development, and communication so teams can launch stable products with confidence.</p>
         <div class="hero-ctas">
-          <a class="btn primary" href="#projects">View Projects</a>
-          <a class="btn" href="assets/resume/resume.pdf" download>Download CV</a>
-          <a class="btn outline" href="#contact">Contact Me</a>
+          <a class="btn primary" href="#contact">Contact Me</a>
+          <button id="downloadCvBtn" class="btn" type="button">Resumes</button>
+          <a class="btn outline" href="#experience">See Experience</a>
+        </div>
+        <div class="hero-highlights">
+          <div class="highlight-card">
+            <h3>Quality-first testing</h3>
+            <p>Find issues early and keep releases stable.</p>
+          </div>
+          <div class="highlight-card">
+            <h3>Developer-aware</h3>
+            <p>Work with modern web and mobile workflows.</p>
+          </div>
+          <div class="highlight-card">
+            <h3>Team coordination</h3>
+            <p>Keep stakeholders aligned with clear communication.</p>
+          </div>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <strong>3</strong>
+            <span>Resume versions</span>
+          </div>
+          <div class="stat">
+            <strong>3</strong>
+            <span>Focused roles</span>
+          </div>
+          <div class="stat">
+            <strong>1</strong>
+            <span>Cum Laude degree</span>
+          </div>
+          <div class="stat">
+            <strong>1</strong>
+            <span>Executive president role</span>
+          </div>
         </div>
       </div>
       <div class="hero-right">
         <!-- Avatar SVG -->
-        <img src="assets/images/avatar.svg" alt="Stefan Delgado avatar" class="avatar" />
+        <img src="assets/images/Professional_Profile.png" alt="Stefan Delgado avatar" class="avatar" />
       </div>
     </section>
 
     <!-- About -->
     <section id="about" class="about container card">
       <h2>About Me</h2>
-      <p>With a background in Web and Mobile Development, I transitioned into project leadership where I manage timelines, coordinate cross-functional teams, and ensure projects are delivered on time and within scope. My focus is planning, delivery, and clear stakeholder communication.</p>
+      <p>I am a versatile IT professional with experience in software quality assurance, web/mobile development, and project coordination. I work closely with teams to improve product quality, execute test plans, and support delivery from planning through deployment.</p>
       <ul class="pm-traits">
-        <li>Stakeholder communication</li>
-        <li>Team coordination</li>
-        <li>Timeline & scope management</li>
-        <li>Decision-making under constraints</li>
+        <li>Test planning & execution</li>
+        <li>Bug reporting & triage</li>
+        <li>Web and mobile application development</li>
+        <li>Team coordination & communication</li>
+        <li>Process improvement</li>
+        <li>Stakeholder collaboration</li>
       </ul>
     </section>
 
+    <section id="approach" class="approach container card">
+      <h2>How I deliver</h2>
+      <div class="approach-grid">
+        <article class="feature-card">
+          <h3>Plan with purpose</h3>
+          <p>Use test plans, clear requirements, and practical checkpoints to improve product quality from day one.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Build with confidence</h3>
+          <p>Combine QA and development insight so bugs are caught early and work moves faster through the pipeline.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Communicate clearly</h3>
+          <p>Keep teams aligned with concise updates, documented progress, and collaborative follow-through.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="why" class="why container card">
+      <h2>Why work with me</h2>
+      <div class="why-grid">
+        <article class="why-card">
+          <h3>Reliable quality</h3>
+          <p>I focus on test coverage and issue clarity so your products launch with confidence.</p>
+        </article>
+        <article class="why-card">
+          <h3>Technical empathy</h3>
+          <p>I communicate with developers in their language and build solutions that are easy to maintain.</p>
+        </article>
+        <article class="why-card">
+          <h3>Clear coordination</h3>
+          <p>I keep stakeholders informed, work organized, and teams moving together toward the same goal.</p>
+        </article>
+        <article class="why-card">
+          <h3>Fast learning</h3>
+          <p>I adapt quickly to new tools, processes, and project needs to keep momentum strong.</p>
+        </article>
+      </div>
+    </section>
+
     <!-- Projects -->
-    <section id="projects" class="projects container">
+    <section id="projects" class="projects container card">
       <h2>Projects</h2>
-      <p class="lead">Case studies focused on planning, delivery and impact. Each entry highlights my role as a Project Manager and lead coordinator.</p>
+      <p class="lead">Detailed case studies are coming soon. For now, these project summaries show how I deliver quality, speed, and coordination.</p>
 
       <div class="project-list">
-        <!-- Example project card -->
         <article class="project card">
           <header class="project-header">
-            <h3>Campus Connect (Student Portal)</h3>
-            <p class="project-role">Role: Project Manager / Team Lead</p>
+            <h3>Quality Assurance Sprint</h3>
+            <p class="project-role">Role: QA Tester</p>
           </header>
           <div class="project-body">
-            <p><strong>Problem:</strong> Students needed a unified portal for events, resources, and club signups.</p>
-            <p><strong>Responsibilities:</strong> Planning & scheduling, sprint coordination, stakeholder liaison with faculty, task delegation, risk mitigation.</p>
-            <p><strong>Tools:</strong> Figma, GitHub, Jira, Slack</p>
-            <p><strong>Outcome:</strong> Delivered within the semester timeline; adoption by 60% of student orgs; improved event sign-up process by 40% (measured by time-to-register).</p>
+            <p><strong>Goal:</strong> Validate new releases with structured test plans and clear bug reports.</p>
+            <p><strong>Approach:</strong> Execute functional, regression, and API tests while collaborating closely with developers.</p>
+            <p><strong>Outcome:</strong> Improved release stability and reduced post-launch defects.</p>
           </div>
           <footer class="project-meta">
-            <span class="badge">Timeline: 10 weeks</span>
-            <span class="badge">Sprints: 5</span>
+            <span class="badge">Test planning</span>
+            <span class="badge">Bug triage</span>
           </footer>
         </article>
 
         <article class="project card">
           <header class="project-header">
-            <h3>Capstone Mobile App</h3>
-            <p class="project-role">Role: Project Manager</p>
+            <h3>Web & Mobile Feature Build</h3>
+            <p class="project-role">Role: Software Developer</p>
           </header>
           <div class="project-body">
-            <p><strong>Problem:</strong> Provide on-campus service booking via mobile.</p>
-            <p><strong>Responsibilities:</strong> Scope definition, sprint planning, client demos, QA coordination, release planning.</p>
-            <p><strong>Tools:</strong> Flutter, Trello, GitHub, Firebase</p>
-            <p><strong>Outcome:</strong> On-time delivery; positive stakeholder feedback; handover documentation produced for maintainers.</p>
+            <p><strong>Goal:</strong> Build responsive features that work reliably across web and mobile.</p>
+            <p><strong>Approach:</strong> Use modern front-end tools to create clean interfaces and maintainable code.</p>
+            <p><strong>Outcome:</strong> Faster user workflows and polished product behavior.</p>
           </div>
           <footer class="project-meta">
-            <span class="badge">Timeline: 12 weeks</span>
-            <span class="badge">Team: 4</span>
+            <span class="badge">HTML/CSS/JS</span>
+            <span class="badge">Responsive UI</span>
           </footer>
         </article>
 
+        <article class="project card">
+          <header class="project-header">
+            <h3>Project Coordination</h3>
+            <p class="project-role">Role: Project Coordinator</p>
+          </header>
+          <div class="project-body">
+            <p><strong>Goal:</strong> Keep teams aligned and project milestones on track.</p>
+            <p><strong>Approach:</strong> Coordinate communication, document progress, and manage stakeholder expectations.</p>
+            <p><strong>Outcome:</strong> Clear handoffs, stronger team collaboration, and better delivery predictability.</p>
+          </div>
+          <footer class="project-meta">
+            <span class="badge">Team alignment</span>
+            <span class="badge">Delivery focus</span>
+          </footer>
+        </article>
       </div>
     </section>
 
     <!-- Skills -->
     <section id="skills" class="skills container card">
       <h2>Skills</h2>
+      <p class="lead">A blend of testing, software development, and coordination skills to support reliable delivery and strong teamwork.</p>
       <div class="skills-grid">
         <div>
-          <h3>Project Management</h3>
+          <h3>Quality Assurance</h3>
           <ul>
-            <li>Agile / Scrum</li>
-            <li>Sprint planning</li>
-            <li>Risk management</li>
-            <li>Stakeholder communication</li>
-            <li>Documentation & reporting</li>
-            <li>Team leadership</li>
+            <li>Test planning & execution</li>
+            <li>Regression and performance testing</li>
+            <li>API testing</li>
+            <li>Bug reporting & triage</li>
+            <li>Test documentation</li>
           </ul>
         </div>
         <div>
-          <h3>Technical</h3>
+          <h3>Software Development</h3>
           <ul>
             <li>HTML, CSS, JavaScript</li>
-            <li>Flutter</li>
-            <li>Git & GitHub</li>
-            <li>APIs & databases</li>
+            <li>React.js, Node.js</li>
+            <li>SQL, MongoDB</li>
+            <li>Responsive web & mobile interfaces</li>
           </ul>
         </div>
         <div>
-          <h3>Tools & Platforms</h3>
+          <h3>Coordination</h3>
           <ul>
-            <li>Jira / Trello / Notion</li>
-            <li>Figma</li>
-            <li>Google Workspace</li>
-            <li>Firebase / Hosting</li>
+            <li>Team collaboration</li>
+            <li>Stakeholder communication</li>
+            <li>Documentation</li>
+            <li>Process improvement</li>
+            <li>Event & meeting coordination</li>
           </ul>
         </div>
       </div>
@@ -137,60 +225,99 @@
     <!-- Experience -->
     <section id="experience" class="experience container card">
       <h2>Experience & Leadership</h2>
-      <article class="role">
-        <h3>ITS Club President</h3>
-        <p class="muted">Led a team of officers and committees, organized technical events, coordinated with faculty advisers, and managed timelines and deliverables.</p>
-        <ul>
-          <li>Managed event planning across 8 officers</li>
-          <li>Coordinated sponsors and faculty stakeholders</li>
-          <li>Delivered 6 major events with cross-campus participation</li>
-        </ul>
-      </article>
+      <p class="lead">A combination of consulting, quality assurance, and leadership roles that reinforce both technical delivery and team coordination.</p>
+      <div class="experience-grid">
+        <article class="role card">
+          <h3>Tech Consultant</h3>
+          <p class="muted">Freelance — Travelers Rest, South Carolina | 01/2024 - Current</p>
+          <ul>
+            <li>Provided technical consulting and support for software and productivity tools.</li>
+            <li>Recommended solutions to improve operational efficiency and digital workflows.</li>
+            <li>Collaborated with clients to align technology decisions with business goals.</li>
+          </ul>
+        </article>
 
-      <article class="role">
-        <h3>Capstone Project — PM Lead</h3>
-        <p class="muted">Managed a cross-functional student team to deliver a mobile booking app. Oversaw sprint planning, QA, and final deployment.</p>
-      </article>
+        <article class="role card">
+          <h3>Software Quality Assurance Tester</h3>
+          <p class="muted">IReply Back Office Services, Inc. | 12/2025 - 03/2026</p>
+          <ul>
+            <li>Executed test plans, identified bugs, and improved product quality.</li>
+            <li>Conducted functional, regression, performance, and API testing.</li>
+            <li>Collaborated with developers to troubleshoot and resolve software issues.</li>
+          </ul>
+        </article>
+
+        <article class="role card">
+          <h3>Club Executive President</h3>
+          <p class="muted">ITS Club USLS | 08/2024 - 05/2025</p>
+          <ul>
+            <li>Led executive meetings and coordinated club events and outreach activities.</li>
+            <li>Managed documentation, communication, and engagement strategies.</li>
+            <li>Supported team operations and fostered collaboration across committees.</li>
+          </ul>
+        </article>
+      </div>
     </section>
 
-    <!-- Certifications -->
-    <section id="certs" class="container card">
-      <h2>Certifications & Training</h2>
-      <ul>
-        <li>Google Project Management (In Progress)</li>
-        <li>Scrum Basics (Course)</li>
-      </ul>
-    </section>
-
-    <!-- Blog / Insights -->
-    <section id="blog" class="container card">
-      <h2>Blog & Insights</h2>
-      <p>Short reflections to show leadership maturity and lessons learned.</p>
-      <ul>
-        <li><a href="#">What I learned managing my first capstone project</a></li>
-        <li><a href="#">Common mistakes student teams make in Agile</a></li>
-      </ul>
+    <section id="credentials" class="credentials container card">
+      <h2>Credentials</h2>
+      <div class="credentials-grid">
+        <div>
+          <h3>Certifications & Training</h3>
+          <ul>
+            <li>AWS Cloud Computing, University of Saint La Salle, 2025</li>
+            <li>Computing Studies Expo 3.0, University of Saint La Salle-Bacolod, 2025</li>
+            <li>Computing Studies Expo 2.0, University of Saint La Salle-Bacolod, 2024</li>
+            <li>DevFest Bacolod City, University of Saint La Salle-Bacolod, 2023 &amp; 2025</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Education & Involvement</h3>
+          <p>University of Saint La Salle — Bachelor of Science in Information Technology, Web and Mobile Application Development, Cum Laude.</p>
+          <ul>
+            <li>Information Technology Society, 2022-2025</li>
+            <li>Executive President, ITS Club USLS, 2024-2025</li>
+            <li>Documentation Committee, ITS Club USLS, 2022-2023</li>
+            <li>DevFest and Computing Expo events, 2023-2025</li>
+          </ul>
+        </div>
+      </div>
     </section>
 
     <!-- Contact -->
     <section id="contact" class="contact container card">
       <h2>Contact</h2>
-      <p>Email: <a href="mailto:youremail@example.com">youremail@example.com</a></p>
-      <p>LinkedIn: <a href="#">linkedin.com/in/yourprofile</a></p>
-      <p>GitHub: <a href="#">github.com/yourusername</a></p>
-      <form id="contactForm" class="contact-form" action="mailto:youremail@example.com" method="GET">
-        <label>Name <input type="text" name="name" required></label>
-        <label>Message <textarea name="message" rows="4" required></textarea></label>
-        <button type="submit" class="btn">Send (opens email)</button>
-      </form>
+      <p class="lead">I’m available for QA testing, software development, and coordination roles. Let’s connect and see how I can help your team move forward.</p>
+      <div class="contact-details">
+        <p><strong>Location:</strong> Travelers Rest, South Carolina</p>
+        <p><strong>Phone:</strong> <a href="tel:+18642010883">(+1) 864 201 0883</a></p>
+        <p><strong>Email:</strong> <a href="mailto:stefanjhonndelgado@gmail.com">stefanjhonndelgado@gmail.com</a></p>
+        <p><strong>GitHub:</strong> <a href="#">github.com/yourusername</a></p>
+      </div>
+      <div class="contact-actions">
+        <a class="btn primary" href="mailto:stefanjhonndelgado@gmail.com">Email me</a>
+        <a class="btn outline" href="https://www.linkedin.com/in/stefan-jhonn-delgado-6652a9407" target="_blank" rel="noopener">View LinkedIn</a>
+      </div>
     </section>
 
   </main>
 
   <footer class="site-footer container">
-    <p>© <span id="year"></span> Stefan Delgado — IT Project Manager</p>
+    <p>© <span id="year"></span> Stefan Delgado — QA Tester · Software Developer · Project Coordinator</p>
   </footer>
 
+  <div id="resumeModal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="resumeModalTitle">
+    <div class="modal-content" role="document">
+      <button id="closeResumeModal" class="modal-close" aria-label="Close resume selector">×</button>
+      <h2 id="resumeModalTitle">Choose a Resume</h2>
+      <p>Select the version you want to download:</p>
+      <div class="resume-options">
+        <a class="btn" href="assets/resume/StefanDelgado_Resume_1.pdf" download target="_blank" rel="noopener">Resume 1 — Quality Assurance Software Tester</a>
+        <a class="btn" href="assets/resume/StefanDelgado_Resume_2.pdf" download target="_blank" rel="noopener">Resume 2 — Software Developer</a>
+        <a class="btn" href="assets/resume/StefanDelgado_Resume_3.pdf" download target="_blank" rel="noopener">Resume 3 — Project Coordinator</a>
+      </div>
+    </div>
+  </div>
   <script src="assets/js/main.js"></script>
 </body>
 </html>

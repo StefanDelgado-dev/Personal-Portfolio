@@ -33,4 +33,29 @@ document.addEventListener('DOMContentLoaded',function(){
       if(!message){ e.preventDefault(); alert('Please add a short message before sending.'); }
     })
   }
+
+  const resumeBtn = document.getElementById('resumeBtn');
+  const downloadCvBtn = document.getElementById('downloadCvBtn');
+  const resumeModal = document.getElementById('resumeModal');
+  const closeResumeModal = document.getElementById('closeResumeModal');
+  if(resumeModal && closeResumeModal){
+    const openModal = () => {
+      resumeModal.classList.add('show');
+      resumeModal.setAttribute('aria-hidden', 'false');
+    };
+    const closeModal = () => {
+      resumeModal.classList.remove('show');
+      resumeModal.setAttribute('aria-hidden', 'true');
+    };
+
+    if(resumeBtn) resumeBtn.addEventListener('click', openModal);
+    if(downloadCvBtn) downloadCvBtn.addEventListener('click', openModal);
+    closeResumeModal.addEventListener('click', closeModal);
+    resumeModal.addEventListener('click', function(e){
+      if(e.target === resumeModal) closeModal();
+    });
+    document.addEventListener('keydown', function(e){
+      if(e.key === 'Escape' && resumeModal.classList.contains('show')) closeModal();
+    });
+  }
 });
